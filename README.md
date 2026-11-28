@@ -7,6 +7,9 @@ One small block, `alu_stage` (8-bit, four operations, registered result), writte
 ## Run in the browser
 Open `rtl-synth-lab.ipynb` in Google Colab and run the cells from top to bottom.
 
+## Open in Colab
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dheepakjay/rtl-synth-lab/blob/main/rtl-synth-lab.ipynb)
+
 ## Run locally
 ```
 pip install yowasp-yosys==0.71.0.0.post1285
